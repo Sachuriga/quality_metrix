@@ -1,5 +1,4 @@
 from setuptools import setup, find_packages
-import setuptools
 import warnings
 def read_requirements():
     try:
@@ -19,6 +18,3 @@ setup(
     packages=find_packages(),    
     install_requires=read_requirements(),
 )
-
-if __name__ == "__main__":
-    setuptools.setup()
