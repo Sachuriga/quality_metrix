@@ -10,7 +10,7 @@ name: nwb4SiliconProbe
 
 on:
   release:
-    types: [Sachuriga Sachuriga]
+    types: [published]
 
 permissions:
   contents: read
